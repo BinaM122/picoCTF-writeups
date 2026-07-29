@@ -15,5 +15,5 @@ Documenting my hands-on learning through **picoCTF (CyLab)** challenges, focusin
 
 | Category | Challenge | Points | Key Concepts / Tools | Write-up |
 | :--- | :--- | :---: | :--- | :---: |
-| **General Skills** | SSH & Ncat Basics | 10 | OpenSSH, Port Banner Grabbing, `ncat` | [Read Write-up](./picoCTF/General-Skills/ssh-and-ncat-basics.md) |
-| **Cryptography** | Simple Cipher | 10 | Substitution Ciphers, Frequency Analysis | [Read Write-up](./picoCTF/Cryptography/caesar-cipher-decoding.md) |
+| **General Skills** | SSH & Ncat Basics | 10 | OpenSSH, Port Banner Grabbing, `ncat` |
+| **Cryptography** | Simple Cipher | 10 | Substitution Ciphers, Frequency Analysis | 
